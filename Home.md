@@ -1,0 +1,68 @@
+# Programación Funcional y Reactiva
+## Higher Order Funtions
+
+*Trabajo de Consulta*
+
+*Objetivos*:
+
+- Aplicar los conocimientos sobre funciones de orden superior.
+- Enviar una función como parámetro.
+### Descripción:
+**Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese
+método estable lo siguiente:**
+
+En donde:
+Un ejemplo de aproximación es el siguiente:
+Utilizando los conceptos expuestos anteriormente debe:
+1. Crear una función con nombre (integracion) que use el método de Simpson para
+   calcular el valor aproximado de cualquier función . Se recomienda analizar lo
+   siguiente:
+   - *El tipo de dato que devolverá la función integracion*
+   
+   - *¿Cuáles son los parámetros que recibe la función?*
+   
+ 
+### Creación de la función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función.
+
+### Calcula el error que se presenta en cada aproximación
+El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
+   math
+   |valorEsperado -valorObtenido|
+   
+   Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
+
+### Código
+```scala
+Metodo de integración númerica Simpson
+*/
+
+def integracion(f:Double => Double, a:Int, b:Int): Double = {
+    val h =(a+b)/2
+    (b-a)*(f(a)+ (4*f(h))+ f(b))/6
+}
+val funcion1: (Double)=> Double =(x:Double) => -math.pow(x,2)+(8*x)-12
+val funcion2: (Double)=> Double=(x:Double) => 3*math.pow(x,2)
+val funcion3: (Double)=> Double=(x:Double) => x + (2*math.pow(x,2))-math.pow(x,3)+ (5*math.pow(x,4))
+val funcion4: (Double)=> Double=(x:Double) => ((2*x)+1)/(math.pow(x,2)+x)
+val funcion5: (Double)=> Double=(x:Double) => math.exp(x)
+val funcion6: (Double)=> Double=(x:Double) => 1 / math.sqrt(x-1)
+val funcion7: (Double)=> Double=(x:Double) => 1/ (1+math.pow(x,2))
+
+val valor_f1 = integracion(funcion1,3,5)
+val valor_f2 = integracion(funcion2,0,2)
+val valor_f3 = integracion(funcion3,-1,1)
+val valor_f4 = integracion(funcion4,1,2)
+val valor_f5 = integracion(funcion5,0,1)
+val valor_f6 = integracion(funcion6,2,3)
+val valor_f7 = integracion(funcion7,0,1)
+
+def error_aproximacion(v_esperado: Double, x: Double): Double = math.abs(v_esperado - x)
+
+error_aproximacion(7.33,valor_f1)
+error_aproximacion(8.0,valor_f2)
+error_aproximacion(3.333,valor_f3)
+error_aproximacion(1.09861,valor_f4)
+error_aproximacion(1.71828,valor_f5)
+error_aproximacion(0.828427,valor_f6)
+error_aproximacion(0.785398,valor_f7)
+```
