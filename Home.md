@@ -18,8 +18,10 @@ Utilizando los conceptos expuestos anteriormente debe:
    calcular el valor aproximado de cualquier función . Se recomienda analizar lo
    siguiente:
    - *El tipo de dato que devolverá la función integracion*
+La función devuelve un tipo de dato double
    
    - *¿Cuáles son los parámetros que recibe la función?*
+La función integración recibe tres parametros: una función de tipo double que devuelve un double, y dos enteros (a,b).
    
  
 ### Creación de la función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función.
