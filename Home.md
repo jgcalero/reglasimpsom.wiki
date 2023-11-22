@@ -1,10 +1,12 @@
 # Programación Funcional y Reactiva
 ## Higher Order Funtions
 
-*Trabajo de Consulta*
+*Función de Simpson*
+*La función de Simpson es una función matemática que se utiliza para aproximar el valor de una integral definida. La función recibe como entrada la función a integrar, los límites de integración y el número de subintervalos.
+
+La función de Simpson se basa en la aproximación de la función a integrar por un polinomio de segundo grado. El polinomio se construye a partir de los valores de la función en los extremos de cada subintervalo.*
 
 *Objetivos*:
-
 - Aplicar los conocimientos sobre funciones de orden superior.
 - Enviar una función como parámetro.
 ### Descripción:
@@ -41,8 +43,7 @@ El error es igual al valor absoluto de la resta entre el valor esperado y el val
 
 ### Código
 ```scala
-Metodo de integración númerica Simpson
-*/
+/*Metodo de integración númerica Simpson*/
 
 def integracion(f:Double => Double, a:Int, b:Int): Double = {
     val h =(a+b)/2
@@ -66,11 +67,10 @@ val valor_f7 = integracion(funcion7,0,1)
 
 def error_aproximacion(v_esperado: Double, x: Double): Double = math.abs(v_esperado - x)
 
-error_aproximacion(7.33,valor_f1)
-error_aproximacion(8.0,valor_f2)
-error_aproximacion(3.333,valor_f3)
-error_aproximacion(1.09861,valor_f4)
-error_aproximacion(1.71828,valor_f5)
-error_aproximacion(0.828427,valor_f6)
-error_aproximacion(0.785398,valor_f7)
-```
+error_aproximacion(v_esperado = 7.33,valor_f1)
+error_aproximacion(v_esperado = 8.0,valor_f2)
+error_aproximacion(v_esperado = 3.333,valor_f3)
+error_aproximacion(v_esperado = 1.09861,valor_f4)
+error_aproximacion(v_esperado = 1.71828,valor_f5)
+error_aproximacion(v_esperado = 0.828427,valor_f6)
+error_aproximacion(v_esperado = 0.785398,valor_f7)
