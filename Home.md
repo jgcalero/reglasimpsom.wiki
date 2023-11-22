@@ -11,6 +11,9 @@
 **Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese
 método estable lo siguiente:**
 
+![image](https://github.com/jgcalero/reglasimpsom/assets/132386033/be7a2277-bf82-469d-9d79-603623915bc3)
+
+
 En donde:
 Un ejemplo de aproximación es el siguiente:
 Utilizando los conceptos expuestos anteriormente debe:
