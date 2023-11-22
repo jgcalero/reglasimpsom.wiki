@@ -13,9 +13,10 @@ método estable lo siguiente:**
 
 ![image](https://github.com/jgcalero/reglasimpsom/assets/132386033/be7a2277-bf82-469d-9d79-603623915bc3)
 
-
 En donde:
 Un ejemplo de aproximación es el siguiente:
+![image](https://github.com/jgcalero/reglasimpsom/assets/132386033/dca65a89-ddd4-4ae0-8c40-28ae51064a37)
+
 Utilizando los conceptos expuestos anteriormente debe:
 1. Crear una función con nombre (integracion) que use el método de Simpson para
    calcular el valor aproximado de cualquier función . Se recomienda analizar lo
